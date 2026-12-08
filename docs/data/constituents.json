@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:58:42.794733+00:00",
+  "updated_at": "2026-12-08T02:45:53.545093+00:00",
   "tickers": [
     "A",
     "AAPL",
@@ -15,7 +15,6 @@
     "ADSK",
     "AEE",
     "AEP",
-    "AES",
     "AFL",
     "AIG",
     "AIZ",
@@ -391,6 +390,7 @@
     "REGN",
     "RF",
     "RJF",
+    "RKT",
     "RL",
     "RMD",
     "ROK",
@@ -408,6 +408,7 @@
     "SKYD",
     "SLB",
     "SMCI",
+    "SN",
     "SNA",
     "SNDK",
     "SNPS",
@@ -430,7 +431,6 @@
     "T",
     "TDG",
     "TDY",
-    "TECH",
     "TEL",
     "TER",
     "TFC",
