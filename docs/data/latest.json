@@ -1,55 +1,54 @@
 {
   "session": "2026-12-17",
-  "status": "intraday",
-  "generated_at": "2026-12-17T18:11:59+00:00",
-  "up": 411,
-  "down": 92,
-  "flat": 0,
+  "status": "closed",
+  "generated_at": "2026-12-17T22:02:48+00:00",
+  "up": 414,
+  "down": 88,
+  "flat": 1,
   "missing": 0,
   "total": 503,
-  "up_pct": 81.71,
-  "down_pct": 18.29,
+  "up_pct": 82.31,
+  "down_pct": 17.5,
   "examples": [
     {
       "ticker": "A",
-      "price": 183.645,
-      "change_pct": 0.128
+      "price": 185.19,
+      "change_pct": 0.971
     },
     {
       "ticker": "AAPL",
-      "price": 329.805,
-      "change_pct": 0.991
+      "price": 328.73,
+      "change_pct": 0.661
     },
     {
       "ticker": "ABBV",
-      "price": 283.695,
-      "change_pct": -0.283
+      "price": 284.88,
+      "change_pct": 0.134
     },
     {
       "ticker": "ABNB",
-      "price": 182.535,
-      "change_pct": 0.178
+      "price": 182.45,
+      "change_pct": 0.132
     },
     {
       "ticker": "ABT",
-      "price": 103.63,
-      "change_pct": -1.107
+      "price": 103.69,
+      "change_pct": -1.05
     },
     {
       "ticker": "ACGL",
-      "price": 99.65,
-      "change_pct": 0.585
+      "price": 99.71,
+      "change_pct": 0.646
     },
     {
       "ticker": "ACN",
-      "price": 214.13,
-      "change_pct": -3.065
+      "price": 213.98,
+      "change_pct": -3.133
     },
     {
       "ticker": "ADBE",
-      "price": 202.41,
-      "change_pct": 0.561
+      "price": 202.45,
+      "change_pct": 0.581
     }
-  ],
-  "minute": "2026-12-17T18:11"
+  ]
 }
