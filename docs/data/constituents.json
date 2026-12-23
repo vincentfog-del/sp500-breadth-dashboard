@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:08:38.963759+00:00",
+  "updated_at": "2026-12-23T19:26:44.607317+00:00",
   "tickers": [
     "A",
     "AAPL",
@@ -41,7 +41,6 @@
     "APO",
     "APP",
     "APTV",
-    "ARE",
     "ARES",
     "ATO",
     "AVGO",
@@ -283,6 +282,7 @@
     "LITE",
     "LLY",
     "LMT",
+    "LNG",
     "LNT",
     "LOW",
     "LRCX",
@@ -309,7 +309,6 @@
     "MMM",
     "MNST",
     "MO",
-    "MOS",
     "MPC",
     "MPWR",
     "MRK",
@@ -393,6 +392,7 @@
     "RKT",
     "RL",
     "RMD",
+    "ROIV",
     "ROK",
     "ROL",
     "ROP",
