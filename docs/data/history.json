@@ -8414,20 +8414,15 @@
   {
     "session": "2026-12-24",
     "status": "closed",
-    "generated_at": "2026-12-25T19:10:47+00:00",
-    "up": 443,
+    "generated_at": "2026-12-25T23:25:53+00:00",
+    "up": 442,
     "down": 60,
     "flat": 0,
-    "missing": 0,
-    "total": 503,
-    "up_pct": 88.07,
-    "down_pct": 11.93,
+    "missing": 1,
+    "total": 502,
+    "up_pct": 88.05,
+    "down_pct": 11.95,
     "examples": [
-      {
-        "ticker": "A",
-        "price": 185.35,
-        "change_pct": 0.827
-      },
       {
         "ticker": "AAPL",
         "price": 345.67,
@@ -8462,6 +8457,11 @@
         "ticker": "ADBE",
         "price": 209.3,
         "change_pct": 2.068
+      },
+      {
+        "ticker": "ADI",
+        "price": 359.32,
+        "change_pct": -0.91
       }
     ]
   }
