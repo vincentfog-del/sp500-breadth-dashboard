@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "session": "2026-12-31",
+    "status": "intraday",
+    "generated_at": "2026-12-31T20:23:33+00:00",
+    "up": 49,
+    "down": 453,
+    "flat": 1,
+    "missing": 0,
+    "total": 503,
+    "up_pct": 9.74,
+    "down_pct": 90.06,
+    "examples": [
+      {
+        "ticker": "A",
+        "price": 181.48,
+        "change_pct": -1.214
+      },
+      {
+        "ticker": "AAPL",
+        "price": 337.335,
+        "change_pct": -0.778
+      },
+      {
+        "ticker": "ABBV",
+        "price": 290.49,
+        "change_pct": -0.514
+      },
+      {
+        "ticker": "ABNB",
+        "price": 178.23,
+        "change_pct": -1.915
+      },
+      {
+        "ticker": "ABT",
+        "price": 110.21,
+        "change_pct": -1.104
+      },
+      {
+        "ticker": "ACGL",
+        "price": 102.84,
+        "change_pct": -0.609
+      },
+      {
+        "ticker": "ACN",
+        "price": 233.77,
+        "change_pct": 1.09
+      },
+      {
+        "ticker": "ADBE",
+        "price": 202.34,
+        "change_pct": 0.273
+      }
+    ],
+    "minute": "2026-12-31T20:23"
+  }
+]
